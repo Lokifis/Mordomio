@@ -1,2 +1,3 @@
 # Mordomio
-Mordomo do meu server
+Mordomo do meu server no discord
+
